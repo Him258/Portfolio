@@ -32,6 +32,13 @@ export function getBotReply(rawInput) {
   }
 
   // Specific projects
+  if (input.includes('tasknest') || input.includes('task nest')) {
+    const p = projects.find((item) => item.title.toLowerCase().includes('tasknest'));
+    return {
+      text: `${p.title}: ${p.description} Stack: ${p.stack.join(', ')}. GitHub: ${p.github}`,
+      showWhatsapp: false,
+    };
+  }
   if (input.includes('beej')) {
     const p = projects.find((item) => item.title.toLowerCase().includes('beej'));
     return {
@@ -152,7 +159,7 @@ export function getBotReply(rawInput) {
 
   // Skills / Tech stack
   if (
-    /(skill|tech|stack|mern|frontend|backend|database|design|ui|react|node|express|mongo|mysql|html|css|javascript|figma|canva|java|python|git|postman|ai|copilot|codex|chatgpt|gemini|antigravity|tools)/.test(
+    /(skill|tech|stack|mern|frontend|backend|database|design|ui|react|node|express|mongo|mysql|html|css|tailwind|socket|jwt|javascript|figma|canva|java|python|git|postman|ai|copilot|codex|chatgpt|gemini|antigravity|tools)/.test(
       input
     )
   ) {

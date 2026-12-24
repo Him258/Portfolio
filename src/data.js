@@ -40,13 +40,13 @@ export const portfolioData = {
       id: 'frontend',
       title: 'Frontend',
       icon: 'code',
-      skills: ['React.js', 'HTML', 'CSS', 'JavaScript'],
+      skills: ['React.js', 'HTML', 'CSS', 'Tailwind CSS', 'JavaScript'],
     },
     {
       id: 'backend',
       title: 'Backend and database',
       icon: 'server',
-      skills: ['Node.js', 'Express.js', 'REST APIs', 'MongoDB', 'MySQL'],
+      skills: ['Node.js', 'Express.js', 'REST APIs', 'Socket.IO', 'JWT', 'MongoDB', 'MySQL'],
     },
     {
       id: 'design',
@@ -106,6 +106,15 @@ export const portfolioData = {
   projectCategories: ['All', 'Web', 'Java', 'Design'],
 
   projects: [
+    {
+      title: 'TaskNest',
+      status: '',
+      category: 'Web',
+      description:
+        'MERN multi-tenant project management app with role-based access, real-time Kanban board (Socket.IO), notifications and audit logs.',
+      stack: ['React', 'Node', 'Express', 'MongoDB', 'Socket.IO', 'JWT', 'Tailwind CSS'],
+      github: 'https://github.com/Him258/TaskNest',
+    },
     {
       title: 'Beej Bhandar',
       status: 'In progress',
